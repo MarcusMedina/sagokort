@@ -1,0 +1,19 @@
+{
+  "name": "Sagokort",
+  "description": "Sagokort för att berätta en saga tillsammans, för en till fyra spelare. Dra slumpade karaktärer, saker, platser och lyckliga slut.",
+  "tagline": "Berätta en saga tillsammans",
+  "languages": [
+    "sv"
+  ],
+  "category": "GameApplication",
+  "emoji": "📖",
+  "bg": "#E7EBF4",
+  "fg": "#1A2140",
+  "keywords": [
+    "sagokort",
+    "berätta saga",
+    "storytelling cards",
+    "kortspel"
+  ],
+  "url": "https://marcusmedina.github.io/sagokort/"
+}
